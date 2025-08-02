@@ -1,6 +1,6 @@
 现在, 你可以修改位于"\resources\quest\quest.json"的json文件, 来进行自定义的副本刷取行为!  
 
-结构体的标准如下:  
+结构体示例如下:  
 ```
 "lounge":{  
         "_TYPE":"dungeon",  
