@@ -7,7 +7,7 @@
         "questName":"[宝箱]水路船二lounge",  
         "_TARGETINFOLIST":[  
             ["stair_lounge","左上",[292,394]],  
-            ["chest","左上", \[ \[0,0,900,739],\[0,529,212,106]]],  
+            ["chest","左上", [[0,0,900,739],[0,529,212,106]]],  
             ["stair_shiphold","左上",[292,394]],  
             ["harken",null,null]  
         ],  
