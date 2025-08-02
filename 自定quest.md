@@ -1,7 +1,8 @@
 现在, 你可以修改位于"\resources\quest\quest.json"的json文件, 来进行自定义的副本刷取行为!  
 
 结构体的标准如下:  
-`"lounge":{  
+```
+"lounge":{  
         "_TYPE":"dungeon",  
         "questName":"[宝箱]水路船二lounge",  
         "_TARGETINFOLIST":[  
@@ -14,4 +15,5 @@
             ["press","TradeWaterway",["EdgeOfTown",[1,1]],1],  
             ["press","shiphold",[1,1],1]  
         ]  
-    },  `
+    },  
+```
