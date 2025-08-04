@@ -2,18 +2,16 @@
 
 结构体示例如下:  
 ```
-"lounge":{  
-        "_TYPE":"dungeon",  
-        "questName":"[宝箱]水路船二lounge",  
-        "_TARGETINFOLIST":[  
-            ["stair_lounge","左上",[292,394]],  
-            ["chest","左上", [[0,0,900,739],[0,529,212,106]]],  
-            ["stair_shiphold","左上",[292,394]],  
-            ["harken",null,null]  
-        ],  
-        "_EOT":[  
-            ["press","TradeWaterway",["EdgeOfTown",[1,1]],1],  
-            ["press","shiphold",[1,1],1]  
-        ]  
-    },  
+"fortress-B3F":{
+        "_TYPE":"dungeon",
+        "questName":"[宝箱]要塞三层",
+        "_TARGETINFOLIST":[
+            ["chest",[[100,1200,700,100]],[[0,355,480,805],[320,1053,300,200]]],
+            ["harken2",[[100,1200,700,100]],null]
+        ],
+        "_EOT":[
+            ["press","impregnableFortress",["EdgeOfTown",[1,1]],1],
+            ["press","fortressb3f","input swipe 650 250 650 900",1]
+        ]
+    },
 ```
