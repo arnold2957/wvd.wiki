@@ -25,3 +25,9 @@ Wvdas的特色之一，[FindcoordsOrElseExecuteFallbackAndWait](https://github.c
 比如，例子中的`["press","impregnableFortress",["EdgeOfTown",[1,1]],1]`，等同于执行`Press(FindcoordsOrElseExecuteFallbackAndWait("impregnableFortress",["EdgeOfTown",[1,1]],1))`。  
 
 ### 最后, 设置路径点.
+我们将在打开的地图中搜索一个路径点. 一个路径点是由三个要素构成的: 目标, 搜索方向, 搜索区域.  
+- 目标  
+目标支持常规目标, 也支持自定义图片.   
+常规目标包括`'harken'`,`'chest'`,`'leaveDung'`,`'position'`,   其中`'harken'`,`'chest'`,`'leaveDung'`就对应地图上的哈肯,宝箱和退出地下城. 而`'position'`是一个自定义坐标. 如何使用这个坐标, 请参阅本小结的末尾"搜索区域"部分.
+自定义图片时, 将图片放入`"_internal\resources\images"`, 并填写不含后缀的文件名即可.  
+
